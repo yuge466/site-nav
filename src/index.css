@@ -1,0 +1,21 @@
+/* 全局样式重置：统一盒模型为 border-box */
+* {
+  box-sizing: border-box;
+}
+
+/* 全屏撑高：html/body/#root 占满视口 */
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+/* 全局基础样式：字体栈（优先系统字体，兼容中文）、背景色、字体抗锯齿 */
+body {
+  font-family:
+    -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC',
+    'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+  background: #f5f6f8;
+  -webkit-font-smoothing: antialiased;
+}

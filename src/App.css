@@ -1,0 +1,168 @@
+/* 整体布局：撑满整个视口高度 */
+.app-layout {
+  min-height: 100vh;
+}
+
+/* 左侧导航栏 */
+.app-sider {
+  background: #fff;
+  border-right: 1px solid #f0f0f0;
+}
+
+/* 顶部 Logo 区域 */
+.logo {
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+/* Logo 图标 */
+.logo-icon {
+  font-size: 22px;
+  color: #1677ff;
+}
+
+/* Logo 文字 */
+.logo-text {
+  font-size: 17px;
+  font-weight: 600;
+  color: #1f2329;
+}
+
+/* 右侧内容区 */
+.app-content {
+  padding: 24px;
+  overflow: auto;
+}
+
+/* ============ 网站直达页 ============ */
+
+/* 分类标题栏：色点 + 标题 + 数量 横向排列 */
+.site-nav-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+/* 分类标识色点 */
+.category-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+/* 分类标题 */
+.category-title {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: #1f2329;
+}
+
+/* 网站数量统计 */
+.category-count {
+  font-size: 13px;
+  color: #999;
+}
+
+/* 网站卡片网格：自动换行，每列最小 150px */
+.site-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 16px;
+}
+
+/* 单个网站卡片 */
+.site-card {
+  background: #fff;
+  border: 1px solid #f0f0f0;
+  border-radius: 10px;
+  padding: 22px 12px 18px;
+  text-align: center;
+  text-decoration: none;
+  transition: all 0.25s ease;
+  display: block;
+}
+
+/* 卡片悬停效果：轻微上浮 + 阴影 */
+.site-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.09);
+  border-color: transparent;
+}
+
+/* 网站首字母头像方块 */
+.site-avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  margin: 0 auto 10px;
+  color: #fff;
+  font-size: 20px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* 网站名称：超长省略 */
+.site-name {
+  font-size: 14px;
+  font-weight: 500;
+  color: #1f2329;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* 网站描述：超长省略 */
+.site-desc {
+  margin-top: 4px;
+  font-size: 12px;
+  color: #999;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* ============ 报表设计占位页 ============ */
+
+/* 占位容器：居中展示功能规划中的状态 */
+.placeholder-page {
+  height: 100%;
+  min-height: 60vh;
+  background: #fff;
+  border: 1px solid #f0f0f0;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+/* 占位页图标 */
+.placeholder-icon {
+  font-size: 48px;
+  color: #1677ff;
+}
+
+/* 占位页标题 */
+.placeholder-title {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: #1f2329;
+}
+
+/* 占位页描述文字 */
+.placeholder-desc {
+  margin: 0;
+  font-size: 14px;
+  color: #999;
+}
